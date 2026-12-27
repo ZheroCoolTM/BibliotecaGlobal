@@ -3,8 +3,13 @@ import type { RepoConfig } from './types';
 // These options can also be changed in the JSON block at the top of index.html.
 // Leave owner, repo, branch and libraryRoot empty for automatic Pages detection.
 export const DEFAULT_CONFIG: RepoConfig = {
-  owner: '', repo: '', branch: '', libraryRoot: '', siteBase: '',
-  cacheMinutes: 15, refreshOnStart: true,
+  owner: 'ZheroCoolTM',
+  repo: 'BibliotecaGlobal-Contenido',
+  branch: 'main',
+  libraryRoot: '',
+  siteBase: '',
+  cacheMinutes: 15,
+  refreshOnStart: true,
 };
 
 export const ROOT_NAMES = ['2Biblioteca', 'Biblioteca'];
