@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "raiz": "2Biblioteca",
+  "actualizado": "2026-12-25T23:05:32.668Z",
+  "carpetas": [
+    "Documentos",
+    "Documentos/Manuales",
+    "Documentos/Notas",
+    "Imágenes",
+    "Imágenes/Bosques",
+    "Imágenes/Ciudades",
+    "Imágenes/Desierto",
+    "Imágenes/Montañas",
+    "Imágenes/Montañas/Lagos",
+    "Música",
+    "Música/Ambient",
+    "Música/Instrumental",
+    "Proyectos",
+    "Proyectos/Diario de viaje",
+    "Proyectos/Serie nocturna",
+    "Recursos",
+    "Recursos/Paletas",
+    "Recursos/Plantillas",
+    "Videos",
+    "Videos/Abstractos",
+    "Videos/Naturaleza"
+  ],
+  "archivos": [
+    {
+      "ruta": "Alpes al atardecer.jpg",
+      "tamano": 291304
+    },
+    {
+      "ruta": "Costa salvaje.webm",
+      "tamano": 2840222
+    },
+    {
+      "ruta": "Documentos/Manuales/Audio digital.pdf",
+      "tamano": 177669
+    },
+    {
+      "ruta": "Documentos/Manuales/Explorador.pdf",
+      "tamano": 175503
+    },
+    {
+      "ruta": "Documentos/Notas/Formatos multimedia.txt",
+      "tamano": 630
+    },
+    {
+      "ruta": "Documentos/Notas/Organizar archivos.md",
+      "tamano": 481
+    },
+    {
+      "ruta": "Ecos nocturnos.mp3",
+      "tamano": 1132748
+    },
+    {
+      "ruta": "Guía de fotografía.pdf",
+      "tamano": 212035
+    },
+    {
+      "ruta": "Horizonte de arena.jpg",
+      "tamano": 46418
+    },
+    {
+      "ruta": "Imágenes/Bosques/Bosque al alba.jpg",
+      "tamano": 58144
+    },
+    {
+      "ruta": "Imágenes/Bosques/Mar de nubes.jpg",
+      "tamano": 75231
+    },
+    {
+      "ruta": "Imágenes/Bosques/Ruta por los Cárpatos.jpg",
+      "tamano": 63495
+    },
+    {
+      "ruta": "Imágenes/Ciudades/Luces de Tokio.jpg",
+      "tamano": 103292
+    },
+    {
+      "ruta": "Imágenes/Ciudades/Shinjuku.jpg",
+      "tamano": 169098
+    },
+    {
+      "ruta": "Imágenes/Desierto/Antes de la tormenta.jpg",
+      "tamano": 55118
+    },
+    {
+      "ruta": "Imágenes/Desierto/Texturas.jpg",
+      "tamano": 58695
+    },
+    {
+      "ruta": "Imágenes/Montañas/Invierno en los Alpes.jpg",
+      "tamano": 120807
+    },
+    {
+      "ruta": "Imágenes/Montañas/Lagos/Auronzo.jpg",
+      "tamano": 139100
+    },
+    {
+      "ruta": "Imágenes/Montañas/Lagos/Tre Cime.jpg",
+      "tamano": 155428
+    },
+    {
+      "ruta": "Imágenes/Montañas/Portada.jpg",
+      "tamano": 81735
+    },
+    {
+      "ruta": "Imágenes/Montañas/Última luz.jpg",
+      "tamano": 73369
+    },
+    {
+      "ruta": "Música/Ambient/Luz de luna.mp3",
+      "tamano": 586268
+    },
+    {
+      "ruta": "Música/Instrumental/Brisa.mp3",
+      "tamano": 436364
+    },
+    {
+      "ruta": "Música/Instrumental/Preludio.mp3",
+      "tamano": 481292
+    },
+    {
+      "ruta": "Niebla en el bosque.jpg",
+      "tamano": 169330
+    },
+    {
+      "ruta": "Órbita azul.jpg",
+      "tamano": 279487
+    },
+    {
+      "ruta": "Proyectos/Diario de viaje/Guion.md",
+      "tamano": 395
+    },
+    {
+      "ruta": "Proyectos/Diario de viaje/Lista de planos.csv",
+      "tamano": 148
+    },
+    {
+      "ruta": "Proyectos/Serie nocturna/Plan de sesión.txt",
+      "tamano": 480
+    },
+    {
+      "ruta": "Recursos/Paletas/Crepúsculo.svg",
+      "tamano": 582
+    },
+    {
+      "ruta": "Recursos/Paletas/Océano.svg",
+      "tamano": 582
+    },
+    {
+      "ruta": "Recursos/Plantillas/Ficha de lectura.md",
+      "tamano": 193
+    },
+    {
+      "ruta": "Recursos/Plantillas/Inventario.csv",
+      "tamano": 75
+    },
+    {
+      "ruta": "Tokio de noche.jpg",
+      "tamano": 284490
+    },
+    {
+      "ruta": "Videos/Abstractos/Marea de luz.webm",
+      "tamano": 400897
+    },
+    {
+      "ruta": "Videos/Naturaleza/Acantilados.webm",
+      "tamano": 3529925
+    }
+  ],
+  "anotaciones": []
+}

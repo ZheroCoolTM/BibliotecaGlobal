@@ -1,0 +1,7 @@
+FORMATOS Y COMPATIBILIDAD
+
+El contenedor de un video no determina por sí solo si se puede reproducir. Dos archivos MP4 pueden utilizar códecs distintos. Para una amplia compatibilidad en la web, prueba MP4 con H.264 y audio AAC, o WebM con VP9 y Opus.
+
+JPEG resulta práctico para fotografía; PNG conserva bordes nítidos en gráficos con texto. WebP permite ajustar la compresión y conservar transparencia. SVG es un formato vectorial adecuado para iconos e ilustraciones.
+
+Para audio, conserva la grabación original en un formato sin pérdida y crea una versión de escucha en MP3 o AAC cuando necesites reducir el tamaño.

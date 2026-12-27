@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="monospace" font-size="24" text-anchor="middle">
+  <path fill="#112546" d="M0 0h180v500H0z"/><path fill="#195974" d="M180 0h180v500H180z"/><path fill="#1F919B" d="M360 0h180v500H360z"/><path fill="#62DFCE" d="M540 0h180v500H540z"/><path fill="#CFF9F1" d="M720 0h180v500H720z"/>
+  <g fill="white"><text x="90" y="425">#112546</text><text x="270" y="425">#195974</text><text x="450" y="425">#1F919B</text></g><g fill="#112546"><text x="630" y="425">#62DFCE</text><text x="810" y="425">#CFF9F1</text></g>
+</svg>
